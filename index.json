@@ -1,0 +1,28 @@
+{
+  "plugins": [
+    {
+      "name": "random-demo",
+      "kind": "protocol",
+      "version": "1.0.0",
+      "label": "随机数（示例）",
+      "description": "每个点位返回 [min, max) 内的随机数。设备配置：{\"min\": 0, \"max\": 100}。用于走通安装 → 建设备 → 出值全流程。",
+      "entry": "protocols/random_value.py"
+    },
+    {
+      "name": "cpu-temp",
+      "kind": "protocol",
+      "version": "1.0.0",
+      "label": "CPU 温度（push 示例）",
+      "description": "读取本机 CPU 温度并按间隔主动推送，演示 push 型协议。设备配置：{\"intervalMs\": 1000}。读不到真实温度时返回模拟值。",
+      "entry": "protocols/cpu_temp.py"
+    },
+    {
+      "name": "logger-sink",
+      "kind": "sink",
+      "version": "1.0.0",
+      "label": "日志输出（北向示例）",
+      "description": "把收到的每条数据批次 / 告警打到网关日志，演示北向插件。",
+      "entry": "sinks/logger_sink.py"
+    }
+  ]
+}
