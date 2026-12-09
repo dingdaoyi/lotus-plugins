@@ -20,8 +20,8 @@
       "name": "logger-sink",
       "kind": "sink",
       "version": "1.0.0",
-      "label": "日志输出（北向示例）",
-      "description": "把每条采集批次 / 告警追加写到脚本同目录的 logger-sink.log（一行一个 JSON）。用于走通 安装 → 新建北向应用 → 绑定采集组 → 看输出。",
+      "label": "日志输出（转发示例）",
+      "description": "把每条采集批次 / 告警追加写到脚本同目录的 logger-sink.log（一行一个 JSON）。用于走通 安装 → 新建转发应用 → 绑定采集组 → 看输出。",
       "entry": "protocols/logger_sink.py"
     }
   ]

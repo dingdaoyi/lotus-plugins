@@ -7,7 +7,7 @@
 ```
 index.json            插件索引（网关只读这个文件 + entry 指向的脚本）
 protocols/            南向协议插件（.py / .sh，JSON-lines 子进程协议）
-sinks/                北向应用插件
+sinks/                转发应用插件
 ```
 
 ## 索引格式
@@ -17,7 +17,7 @@ sinks/                北向应用插件
   "plugins": [
     {
       "name": "random-demo",          // 唯一标识：字母数字 - _
-      "kind": "protocol",             // protocol（南向）| sink（北向）
+      "kind": "protocol",             // protocol（南向）| sink（转发）
       "version": "1.0.0",
       "label": "随机数（示例）",
       "description": "一句话说明",
