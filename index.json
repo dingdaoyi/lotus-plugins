@@ -21,7 +21,7 @@
       "kind": "sink",
       "version": "1.0.0",
       "label": "日志输出（转发示例）",
-      "description": "把每条采集批次 / 告警追加写到脚本同目录的 logger-sink.log（一行一个 JSON）。用于走通 安装 → 新建转发应用 → 绑定采集组 → 看输出。",
+      "description": "把每条采集批次 / 告警追加写到脚本同目录的日志文件（可在应用的「插件参数」里改文件名、开关格式化）。用于走通 安装 → 新建转发应用 → 绑定采集组 → 看输出。",
       "entry": "protocols/logger_sink.py"
     }
   ]
